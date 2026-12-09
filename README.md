@@ -4,36 +4,40 @@ Fresh jobs from company career pages in India, updated daily by [Seekvara](https
 
 Every job here was posted in the last 7 days on the company's own careers page and is still open. **Apply** opens the company's own posting. **Check your fit** shows how well your resume matches and who to reach out to at the company.
 
-_Updated 2026-12-08 · 55 jobs_
+_Updated 2026-12-09 · 66 jobs_
 
-[Fresher (0-1 yrs)](#fresher-0-1-yrs) (1) · [1-3 yrs](#1-3-yrs) (2) · [3-8 yrs](#3-8-yrs) (25) · [8+ yrs](#8-yrs) (4) · [Data](#data) (4) · [Product](#product) (2) · [All levels](#all-levels) (17)
+[Fresher (0-1 yrs)](#fresher-0-1-yrs) (1) · [1-3 yrs](#1-3-yrs) (3) · [3-8 yrs](#3-8-yrs) (23) · [8+ yrs](#8-yrs) (3) · [Data](#data) (5) · [Product](#product) (8) · [All levels](#all-levels) (23)
 
 ## Fresher (0-1 yrs)
 
 | Company | Role | City | Posted | Apply | Fit |
 |---|---|---|---|---|---|
-| Meesho | Trainee - Recruitment Coordinator | Bengaluru | 2026-12-02 | [Apply](https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=fresher) |
+| Paytm | Product Design Intern - Growth & Communication | Noida | 2026-12-09 | [Apply](https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=fresher) |
 
 ## 1-3 yrs
 
 | Company | Role | City | Posted | Apply | Fit |
 |---|---|---|---|---|---|
-| Razorpay | Associate, Performance Marketing | Bengaluru | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=1-3-yrs) |
+| CRED | lending partnerships | Bengaluru | 2026-12-09 | [Apply](https://jobs.lever.co/cred/8a9aaa64-fddd-4369-80f5-44f9bfd463ed/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=1-3-yrs) |
+| Zeta | Site Reliability Engineer- II | Mumbai | 2026-12-09 | [Apply](https://jobs.lever.co/zeta/4348c6d2-1d2e-487e-ba16-ea48881de935/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=1-3-yrs) |
 | Rubrik | Software Engineer - Enterprise Apps | Bengaluru | 2026-12-04 | [Apply](https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=1-3-yrs) |
 
 ## 3-8 yrs
 
 | Company | Role | City | Posted | Apply | Fit |
 |---|---|---|---|---|---|
+| MongoDB | Engineering Manager | Gurugram | 2026-12-09 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8415234) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
+| Groww | Manager - NBFC Compliance | Bengaluru | 2026-12-09 | [Apply](https://job-boards.eu.greenhouse.io/groww/jobs/5059901101) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
+| Razorpay | Manager, Enterprise Partnership | Gurugram | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4756464005) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
+| Razorpay | Senior Manager, Key Accounts | Bengaluru | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761656005) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
+| MongoDB | Senior Software Engineer | Gurugram | 2026-12-08 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8415246) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | MongoDB | Solutions Architect | Gurugram | 2026-12-08 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8443331) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Meesho | Senior Manager - FnE | Bengaluru | 2026-12-08 | [Apply](https://jobs.lever.co/meesho/af4d728a-83c1-4354-8e51-c03329e975ee/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Groww | Surveillance Associate | Mumbai | 2026-12-08 | [Apply](https://job-boards.eu.greenhouse.io/groww/jobs/5048922101) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
-| Swiggy | Lead Software Dev Engineering in Test | Bengaluru | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/SWIGGY/6000000001636510-lead-software-dev-engineering-in-test?oga=true) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | MongoDB | Technical Services Engineer | Bengaluru | 2026-12-08 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8461650) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | MongoDB | Technical Services Engineer | Bengaluru | 2026-12-08 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8445058) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
-| Swiggy | Sr. Software Development Engineer in Test | Bengaluru | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/SWIGGY/6000000001636486-sr-software-development-engineer-in-test-?oga=true) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
+| Razorpay | Senior Associate, Emerging Business | Bengaluru | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759906005) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | MongoDB | Senior Engineering Manager, Atlas Agent Engine | Gurugram | 2026-12-07 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8168865) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
-| Razorpay | Senior Associate, Emerging Business | Bengaluru | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759912005) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Rubrik | Senior Software Engineer - Systems Engineering | Bengaluru | 2026-12-04 | [Apply](https://www.rubrik.com/company/careers/departments/job.8405194?gh_jid=8405194) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Databricks | Senior Solutions Engineer | Bengaluru | 2026-12-04 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8972004002) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Databricks | Senior Solutions Engineer | Bengaluru | 2026-12-04 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8972003002) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
@@ -45,11 +49,6 @@ _Updated 2026-12-08 · 55 jobs_
 | Sarvam AI | Partner Enablement Lead | Bengaluru | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/sarvam/6522625f-51c7-420d-91da-e894348db7d9/application) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Sarvam AI | ISV Partner Lead | Bengaluru | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/sarvam/e1a225b5-70a1-49a7-a9bf-bdad1bafe34d/application) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Freshworks | Lead - Cybersecurity Audit & Assurance | Chennai | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/freshworks/744000164864269) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
-| Paytm | Manager – Financial Reporting & Related Party Governance | Noida | 2026-12-02 | [Apply](https://jobs.lever.co/paytm/bf11c2a2-bcb0-424d-a854-30cf9f3bdb3b/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
-| Sarvam AI | SDE3, GRC | Bengaluru | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/sarvam/b0ece9d4-b18a-4847-aa25-7b7b05982961/application) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
-| MongoDB | Senior Relationship Account Manager | Gurugram | 2026-12-02 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8392313) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
-| Databricks | Sr. Solutions Architect | Bengaluru | 2026-12-02 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8874902002) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
-| Databricks | Solutions Architect | Bengaluru | 2026-12-02 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8885069002) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 
 ## 8+ yrs
 
@@ -58,21 +57,27 @@ _Updated 2026-12-08 · 55 jobs_
 | MongoDB | Staff Engineer | Bengaluru | 2026-12-08 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8455619) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=8-plus-yrs) |
 | Paytm | Regulatory Compliance - PML | Mumbai | 2026-12-07 | [Apply](https://jobs.lever.co/paytm/0110fe33-f00f-409b-bf8d-bd6486419077/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=8-plus-yrs) |
 | Rubrik | Regional Director/Sales Leader, West (India) | Mumbai | 2026-12-07 | [Apply](https://www.rubrik.com/company/careers/departments/job.8223472?gh_jid=8223472) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=8-plus-yrs) |
-| Sarvam AI | Staff Engineer, Security Architecture | Bengaluru | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/sarvam/15f54391-eff9-4775-9846-76449ec615b4/application) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=8-plus-yrs) |
 
 ## Data
 
 | Company | Role | City | Posted | Apply | Fit |
 |---|---|---|---|---|---|
+| MongoDB | Director, Analytics | Bengaluru | 2026-12-09 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8466524) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=data) |
+| Bolna AI | Data Scientist | Bengaluru | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/bolna/5224acad-a878-41ae-88da-b2be6678b3d0/application) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=data) |
+| MongoDB | Director, Analytics | Bengaluru | 2026-12-08 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8456862) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=data) |
 | Sarvam AI | Enterprise Sales Specialist, Document AI | Bengaluru | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/sarvam/bb8bcab4-3981-4b0b-b03f-100fb3d52c31/application) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=data) |
-| Swiggy | Staff Data Scientist | Bengaluru | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001636516) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=data) |
 | Paytm | Data Analyst- Finance | Bengaluru | 2026-12-03 | [Apply](https://jobs.lever.co/paytm/c6d3b167-4763-4710-921c-3c6c197742f8/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=data) |
-| Sarvam AI | Software Development Engineer 3, AI & Application Security | Bengaluru | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91/application) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=data) |
 
 ## Product
 
 | Company | Role | City | Posted | Apply | Fit |
 |---|---|---|---|---|---|
+| InMobi | Senior Product Manager- Ad Experiences Platform | Bengaluru | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/inmobi/jobs/8410755) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=product) |
+| InMobi | Product Manager- Ad Supply Platform | Bengaluru | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/inmobi/jobs/8410724) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=product) |
+| InMobi | Product Manager – Ads Data Platform | Bengaluru | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/inmobi/jobs/8410796) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=product) |
+| InMobi | Group Product Manager – Ads Intelligence Platform (ML) | Bengaluru | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/inmobi/jobs/8410783) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=product) |
+| Razorpay | Associate Business Analyst | Bengaluru | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761648005) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=product) |
+| Paytm | PPSL - Product Management - P4B (Experience : 6-9 yrs) | Noida | 2026-12-08 | [Apply](https://jobs.lever.co/paytm/82d0e251-cf63-42dc-afd8-5bc26be330c7/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=product) |
 | InMobi | Group Product Manager, CTV | Bengaluru | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/inmobi/jobs/8441685) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=product) |
 | Paytm | Product Management - Lending Product (CIR) \| Experience : 5 -12 yrs | Noida | 2026-12-07 | [Apply](https://jobs.lever.co/paytm/2f6af73f-9690-4d03-acfc-5f301128712b/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=product) |
 
@@ -80,6 +85,13 @@ _Updated 2026-12-08 · 55 jobs_
 
 | Company | Role | City | Posted | Apply | Fit |
 |---|---|---|---|---|---|
+| Swiggy | Applied Scientist II | Bengaluru | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001640114) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
+| GitLab | Quality Assurance Engineer | Bengaluru | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8970804002) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
+| Swiggy | Growth Manager I | Chennai | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001640017) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
+| Meesho | Deputy Manager - Treasury | Bengaluru | 2026-12-09 | [Apply](https://jobs.lever.co/meesho/6344c11f-a316-4532-8bba-6241e9532962/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
+| Swiggy | Captain 1 | Bengaluru | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001639879) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
+| Swiggy | Executive - SLP & Security | Lucknow, UP, India | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001637127) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
+| Razorpay | Executive, Group Compliance | Bengaluru | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Growth Manager | Surat, GJ, India | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001637095) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Account Manager | Bhopal, MP, India | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001637089) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | CRED | regional collection manager (Delhi) - flows | Delhi NCR | 2026-12-08 | [Apply](https://jobs.lever.co/cred/35183d20-b929-4d86-a7d5-0ae283171da4/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
@@ -96,7 +108,6 @@ _Updated 2026-12-08 · 55 jobs_
 | Sarvam AI | Sales Specialist, Samvaad Self-Serve | Bengaluru | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/sarvam/032660c9-26bc-4889-baa1-9bbcee1c23fc/application) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Sarvam AI | Deployment Engineer | Bengaluru | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/sarvam/d2d593e6-be5a-4431-b1fa-86f18d1c7edf/application) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Groww | Associate - Influencer Marketing | Bengaluru | 2026-12-03 | [Apply](https://job-boards.eu.greenhouse.io/groww/jobs/5056757101) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
-| Sarvam AI | SDE2, IT Security | Bengaluru | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/sarvam/717a3d3c-29b0-4d3e-b8f3-6cec938c0c87/application) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 
 ## About this list
 
