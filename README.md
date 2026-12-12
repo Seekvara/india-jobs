@@ -4,7 +4,7 @@ Fresh jobs from company career pages in India, updated daily by [Seekvara](https
 
 Every job here was posted in the last 7 days on the company's own careers page and is still open. **Apply** opens the company's own posting. **Check your fit** shows how well your resume matches and who to reach out to at the company.
 
-_Updated 2026-12-11 · 72 jobs_
+_Updated 2026-12-12 · 72 jobs_
 
 [Fresher (0-1 yrs)](#fresher-0-1-yrs) (1) · [1-3 yrs](#1-3-yrs) (2) · [3-8 yrs](#3-8-yrs) (24) · [8+ yrs](#8-yrs) (4) · [Data](#data) (9) · [Product](#product) (8) · [All levels](#all-levels) (24)
 
