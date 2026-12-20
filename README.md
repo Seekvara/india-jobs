@@ -4,9 +4,9 @@ Fresh jobs from company career pages in India, updated daily by [Seekvara](https
 
 Every job here was posted in the last 7 days on the company's own careers page and is still open. **Apply** opens the company's own posting. **Check your fit** shows how well your resume matches and who to reach out to at the company.
 
-_Updated 2026-12-19 · 103 jobs_
+_Updated 2026-12-20 · 102 jobs_
 
-[Fresher (0-1 yrs)](#fresher-0-1-yrs) (2) · [1-3 yrs](#1-3-yrs) (5) · [3-8 yrs](#3-8-yrs) (48) · [8+ yrs](#8-yrs) (5) · [Data](#data) (7) · [Product](#product) (7) · [All levels](#all-levels) (29)
+[Fresher (0-1 yrs)](#fresher-0-1-yrs) (2) · [1-3 yrs](#1-3-yrs) (5) · [3-8 yrs](#3-8-yrs) (48) · [8+ yrs](#8-yrs) (5) · [Data](#data) (7) · [Product](#product) (6) · [All levels](#all-levels) (29)
 
 ## Fresher (0-1 yrs)
 
@@ -29,6 +29,7 @@ _Updated 2026-12-19 · 103 jobs_
 
 | Company | Role | City | Posted | Apply | Fit |
 |---|---|---|---|---|---|
+| Swiggy | Senior Strategic Account Manager | Mumbai | 2026-12-19 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001663041) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Bosch | Senior Technical lead for microcontroller/SoC hardware application development | Bengaluru | 2026-12-18 | [Apply](https://jobs.smartrecruiters.com/boschgroup/744000167864638) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Bosch | Product Certification Engineer – Power tools | Chennai | 2026-12-18 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167862639-product-certification-engineer-power-tools?oga=true) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Elastic | Senior Manager, Consulting | Bengaluru | 2026-12-18 | [Apply](https://jobs.elastic.co/jobs?gh_jid=8155959&gh_jid=8155959) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
@@ -60,7 +61,6 @@ _Updated 2026-12-19 · 103 jobs_
 | Bosch | Senior Mobile APP (IOS/AOS) Developer\_ECT2 | coimbatore, India | 2026-12-16 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167360469-senior-mobile-app-ios-aos-developer-ect2?oga=true) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Bosch | ECT2\_Embedded-IoT-TestEngineer\_Kadi | Pune | 2026-12-16 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167360219-ect2-embedded-iot-testengineer-kadi?oga=true) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | MongoDB | Solutions Architect | Bengaluru | 2026-12-16 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8484523) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
-| Razorpay | Lead Software Development Engineer | Bengaluru | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | HackerRank | India Finance Manager | Bengaluru | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/hackerrank/jobs/8463448) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Rubrik | Senior Sales Engineer, Mumbai | Mumbai | 2026-12-15 | [Apply](https://www.rubrik.com/company/careers/departments/job.8403210?gh_jid=8403210) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Razorpay | Senior Product Marketing Manager | Bengaluru | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762418005) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
@@ -109,7 +109,6 @@ _Updated 2026-12-19 · 103 jobs_
 | Paytm | Product Management - Lending Product. \| Experience : 4 -7 yrs | Bengaluru | 2026-12-17 | [Apply](https://jobs.lever.co/paytm/d472ed24-43e2-4ca5-99b4-bbe919f006e8/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=product) |
 | Razorpay | Product Manager II | Bengaluru | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=product) |
 | Paytm | Product Management - UPI Product \| Experience : 3- 6 Years | Bengaluru | 2026-12-15 | [Apply](https://jobs.lever.co/paytm/3b8bca27-382f-4750-8dee-fa79f1d0a9c6/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=product) |
-| Swiggy | Product Manager II | Bengaluru | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001651674) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=product) |
 | Meesho | Product Manager II | Bengaluru | 2026-12-14 | [Apply](https://jobs.lever.co/meesho/e184b67a-5aad-4a55-b27d-9d9c1ee4f83b/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=product) |
 
 ## All levels
