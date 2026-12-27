@@ -4,9 +4,9 @@ Fresh jobs from company career pages in India, updated daily by [Seekvara](https
 
 Every job here was posted in the last 7 days on the company's own careers page and is still open. **Apply** opens the company's own posting. **Check your fit** shows how well your resume matches and who to reach out to at the company.
 
-_Updated 2026-12-26 · 81 jobs_
+_Updated 2026-12-27 · 81 jobs_
 
-[Fresher (0-1 yrs)](#fresher-0-1-yrs) (1) · [3-8 yrs](#3-8-yrs) (30) · [8+ yrs](#8-yrs) (6) · [Data](#data) (5) · [Product](#product) (7) · [All levels](#all-levels) (32)
+[Fresher (0-1 yrs)](#fresher-0-1-yrs) (1) · [3-8 yrs](#3-8-yrs) (31) · [8+ yrs](#8-yrs) (6) · [Data](#data) (5) · [Product](#product) (7) · [All levels](#all-levels) (31)
 
 ## Fresher (0-1 yrs)
 
@@ -18,6 +18,7 @@ _Updated 2026-12-26 · 81 jobs_
 
 | Company | Role | City | Posted | Apply | Fit |
 |---|---|---|---|---|---|
+| Swiggy | Senior Executive Videographer | Mumbai | 2026-12-26 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001673760) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Databricks | Workday Integration Developer | Bengaluru | 2026-12-24 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Netomi | SDE II - Backend | Remote (India) | 2026-12-24 | [Apply](https://jobs.lever.co/netomi/3d500423-7cac-4ef0-9834-5f895f03a00e/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | MongoDB | Field Marketing Manager | Gurugram | 2026-12-24 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8507403) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
@@ -86,6 +87,7 @@ _Updated 2026-12-26 · 81 jobs_
 
 | Company | Role | City | Posted | Apply | Fit |
 |---|---|---|---|---|---|
+| Swiggy | Client Servicing Executive | Mumbai | 2026-12-26 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001673735) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Bosch | BGSW\_SAP\_Controlling\_Consultant | Bengaluru | 2026-12-26 | [Apply](https://jobs.smartrecruiters.com/boschgroup/744000169000548) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Bosch | HR Service Delivery Specialist\_MPIN | Bengaluru | 2026-12-24 | [Apply](https://jobs.smartrecruiters.com/boschgroup/744000168905649) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Growth Manager I | Ahmedabad | 2026-12-24 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001673705) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
@@ -116,8 +118,6 @@ _Updated 2026-12-26 · 81 jobs_
 | Swiggy | Growth Manager | Firozabad, UP, India | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001665639) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Account Manager | Bhubaneswar, OD, India | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001665564) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Zscaler | Staff Threat Researcher | Bengaluru | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5295952007) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
-| Swiggy | Growth Manager I | Chennai | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001664882) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
-| Swiggy | Growth Manager II | Dharamshala, HP, India | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001664689) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 
 ## About this list
 
