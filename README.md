@@ -4,9 +4,9 @@ Fresh jobs from company career pages in India, updated daily by [Seekvara](https
 
 Every job here was posted in the last 7 days on the company's own careers page and is still open. **Apply** opens the company's own posting. **Check your fit** shows how well your resume matches and who to reach out to at the company.
 
-_Updated 2026-12-31 · 53 jobs_
+_Updated 2027-01-01 · 51 jobs_
 
-[Fresher (0-1 yrs)](#fresher-0-1-yrs) (1) · [3-8 yrs](#3-8-yrs) (23) · [8+ yrs](#8-yrs) (3) · [Product](#product) (1) · [All levels](#all-levels) (25)
+[Fresher (0-1 yrs)](#fresher-0-1-yrs) (1) · [3-8 yrs](#3-8-yrs) (22) · [8+ yrs](#8-yrs) (1) · [Product](#product) (1) · [All levels](#all-levels) (26)
 
 ## Fresher (0-1 yrs)
 
@@ -40,15 +40,12 @@ _Updated 2026-12-31 · 53 jobs_
 | Meesho | Senior Manager - Business Advisory | Bengaluru | 2026-12-28 | [Apply](https://jobs.lever.co/meesho/d1aa34f0-3db4-4ba0-bf2b-896bc77f2b1d/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Meesho | Senior Manager- Direct Taxation | Bengaluru | 2026-12-28 | [Apply](https://jobs.lever.co/meesho/3601cbe1-9945-4b56-bd38-be35dbe68ee2/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Swiggy | Senior Executive Videographer | Mumbai | 2026-12-26 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001673760) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
-| Databricks | Workday Integration Developer | Bengaluru | 2026-12-24 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 
 ## 8+ yrs
 
 | Company | Role | City | Posted | Apply | Fit |
 |---|---|---|---|---|---|
 | Druva | Director, Information Security | Pune | 2026-12-28 | [Apply](https://www.druva.com/why-druva/explore/careers/jobs/8958152002/?gh_jid=8958152002) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=8-plus-yrs) |
-| Bosch | Head of Global Marketing\_MPIN | Bengaluru | 2026-12-24 | [Apply](https://jobs.smartrecruiters.com/boschgroup/744000168904912) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=8-plus-yrs) |
-| Toast | Principal Technical Risk Analyst | Bengaluru | 2026-12-24 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8508589) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=8-plus-yrs) |
 
 ## Product
 
@@ -60,18 +57,21 @@ _Updated 2026-12-31 · 53 jobs_
 
 | Company | Role | City | Posted | Apply | Fit |
 |---|---|---|---|---|---|
+| Bosch | Group Leader of Technical Support and Services | Kanchipuram, TAMILNADU, India | 2026-12-31 | [Apply](https://jobs.smartrecruiters.com/boschgroup/744000169502229) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
+| Swiggy | Captain 2 - Trip Assist | Bengaluru | 2026-12-31 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001676565) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
+| Swiggy | Onboarding Manager | Lucknow, UP, India | 2026-12-31 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001676553) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
+| Bosch | IN\_RBIN\_Senior Engineer\_Front Line Manager \_NaP/MFC14 | Nashik, Maharashtra, India | 2026-12-31 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000169500800-in-rbin-senior-engineer-front-line-manager-nap-mfc14?oga=true) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
+| Paytm | Product Operation - Associate | Noida | 2026-12-31 | [Apply](https://jobs.lever.co/paytm/6fc868eb-1069-4f68-adba-b02be122cf90/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Engineering Manager (Data Platform) | Bengaluru | 2026-12-31 | [Apply](https://jobs.smartrecruiters.com/SWIGGY/6000000001676498-engineering-manager-data-platform-?oga=true) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Executive - Warehouse | Bhiwandi, MH, India | 2026-12-31 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001676469) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Bosch | IN\_RBIN\_Assistant Manager - BidP1/TEF4\_Data Scientist | Bannikuppe (Bidadi), KA, India | 2026-12-31 | [Apply](https://jobs.smartrecruiters.com/boschgroup/744000169491009) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Databricks | Manager - FDE (Forward Deployed Engineering) | Remote (India) | 2026-12-31 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Growth Manager I | Darbhanga, BR, India | 2026-12-30 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001676111) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
-| Swiggy | Manager- Business Finance | Bengaluru | 2026-12-30 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001676080) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Elastic | Enterprise Account Executive - Digital Native | Bengaluru | 2026-12-30 | [Apply](https://jobs.elastic.co/jobs?gh_jid=8473390&gh_jid=8473390) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Growth Manager II | Ajmer, RJ, India | 2026-12-29 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001675329) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Manager - Category Business Finance | Bengaluru | 2026-12-29 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001675303) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Bolna AI | Founder's Office | Bengaluru | 2026-12-29 | [Apply](https://jobs.ashbyhq.com/bolna/a001799a-515e-4616-ab3e-ed2ffe66d71e/application) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Assistant Manager - Growth | Bengaluru | 2026-12-29 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001675277) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
-| Bosch | IN\_RBIN\_Senior Manager/ Deputy General Manager\_ BidP1/MOE21 | Bannikuppe (Bidadi), KA, India | 2026-12-29 | [Apply](https://jobs.smartrecruiters.com/boschgroup/744000169211649) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Manager - Growth | Bengaluru | 2026-12-29 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001675199) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Bosch | IN\_RBIN\_Area Sales Manager\_Siliguri (Power Tools) | Siliguri, WB, India | 2026-12-29 | [Apply](https://jobs.smartrecruiters.com/boschgroup/744000169196039) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Growth Manager I | Mumbai | 2026-12-29 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001675003) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
@@ -80,11 +80,9 @@ _Updated 2026-12-31 · 53 jobs_
 | Swiggy | Growth Manager | Dehradun, UK, India | 2026-12-28 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001674308) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Key Accounts Manager II | Bengaluru | 2026-12-28 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001674302) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Domestic Destination Expert - CREW Captain | Bengaluru | 2026-12-28 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001674117) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
-| Swiggy | Legal Counsel I | Bengaluru | 2026-12-28 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001674091) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Growth Manager | Chennai | 2026-12-28 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001673997) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Cluster Manager | Bengaluru | 2026-12-28 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001673864) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Bosch | BGSW\_SAP\_Controlling\_Consultant | Bengaluru | 2026-12-26 | [Apply](https://jobs.smartrecruiters.com/boschgroup/744000169000548) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
-| Bosch | HR Service Delivery Specialist\_MPIN | Bengaluru | 2026-12-24 | [Apply](https://jobs.smartrecruiters.com/boschgroup/744000168905649) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 
 ## About this list
 
