@@ -4,9 +4,9 @@ Fresh jobs from company career pages in India, updated daily by [Seekvara](https
 
 Every job here was posted in the last 7 days on the company's own careers page and is still open. **Apply** opens the company's own posting. **Check your fit** shows how well your resume matches and who to reach out to at the company.
 
-_Updated 2027-01-01 · 51 jobs_
+_Updated 2027-01-02 · 50 jobs_
 
-[Fresher (0-1 yrs)](#fresher-0-1-yrs) (1) · [3-8 yrs](#3-8-yrs) (22) · [8+ yrs](#8-yrs) (1) · [Product](#product) (1) · [All levels](#all-levels) (26)
+[Fresher (0-1 yrs)](#fresher-0-1-yrs) (1) · [3-8 yrs](#3-8-yrs) (22) · [8+ yrs](#8-yrs) (1) · [Product](#product) (1) · [All levels](#all-levels) (25)
 
 ## Fresher (0-1 yrs)
 
@@ -18,6 +18,7 @@ _Updated 2027-01-01 · 51 jobs_
 
 | Company | Role | City | Posted | Apply | Fit |
 |---|---|---|---|---|---|
+| Swiggy | Senior Growth Manager I | Dhanbad, JH, India | 2027-01-02 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001676875) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Swiggy | Software Dev Engineer III | Bengaluru | 2026-12-31 | [Apply](https://jobs.smartrecruiters.com/SWIGGY/6000000001676492-software-dev-engineer-iii?oga=true) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Groww | Legal Consultant | Bengaluru | 2026-12-30 | [Apply](https://job-boards.eu.greenhouse.io/groww/jobs/5090354101) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Sarvam AI | Software Development Engineer 3, Enterprise Platform | Bengaluru | 2026-12-30 | [Apply](https://jobs.ashbyhq.com/sarvam/3311324f-d48a-44f1-9993-d26d837d43f8/application) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
@@ -39,7 +40,6 @@ _Updated 2027-01-01 · 51 jobs_
 | Razorpay | Manager, Cross Border | Bengaluru | 2026-12-28 | [Apply](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767128005) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Meesho | Senior Manager - Business Advisory | Bengaluru | 2026-12-28 | [Apply](https://jobs.lever.co/meesho/d1aa34f0-3db4-4ba0-bf2b-896bc77f2b1d/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 | Meesho | Senior Manager- Direct Taxation | Bengaluru | 2026-12-28 | [Apply](https://jobs.lever.co/meesho/3601cbe1-9945-4b56-bd38-be35dbe68ee2/apply) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
-| Swiggy | Senior Executive Videographer | Mumbai | 2026-12-26 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001673760) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=3-8-yrs) |
 
 ## 8+ yrs
 
@@ -82,7 +82,6 @@ _Updated 2027-01-01 · 51 jobs_
 | Swiggy | Domestic Destination Expert - CREW Captain | Bengaluru | 2026-12-28 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001674117) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Growth Manager | Chennai | 2026-12-28 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001673997) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 | Swiggy | Cluster Manager | Bengaluru | 2026-12-28 | [Apply](https://jobs.smartrecruiters.com/swiggy/6000000001673864) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
-| Bosch | BGSW\_SAP\_Controlling\_Consultant | Bengaluru | 2026-12-26 | [Apply](https://jobs.smartrecruiters.com/boschgroup/744000169000548) | [Check your fit](https://app.seekvara.com/login?signup&utm_source=github&utm_medium=jobs_feed&utm_campaign=all-levels) |
 
 ## About this list
 
